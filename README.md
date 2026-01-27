@@ -41,27 +41,13 @@ Containerized FastAPI service that ingests WhatsApp-like webhook messages exactl
 
 ---
 
-## ⚙️ Configuration (12-Factor)
-
-All configuration is via environment variables:
-
-| Variable | Description |
-|--------|------------|
-| `DATABASE_URL` | SQLite DB path (e.g. `sqlite:////data/app.db`) |
-| `WEBHOOK_SECRET` | HMAC secret for webhook verification |
-| `LOG_LEVEL` | Logging level (default: INFO) |
-
-❗ `WEBHOOK_SECRET` is mandatory.  
-If missing, `/health/ready` will return **503**.
-
----
-
 ## ▶️ Running with Docker Compose (Recommended)
 
 ### 1️⃣ Set environment variable
 
 ```bash
 export WEBHOOK_SECRET="devsecret"
+
 =======
 #Lyftr AI – Backend Assignment
 
