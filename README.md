@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# Lyftr AI — Backend Assignment
+# Lyftr AI 
 
 Containerized FastAPI service that ingests WhatsApp-like webhook messages exactly once, exposes query & analytics APIs, emits structured logs, and exports Prometheus-style metrics.
 
